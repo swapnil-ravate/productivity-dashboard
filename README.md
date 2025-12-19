@@ -2,6 +2,12 @@
 
 A modern, feature-rich productivity dashboard designed to help you stay organized and focused. Built with vanilla JavaScript, HTML, and CSS, this dashboard offers a beautiful dark/light theme with smooth animations and a premium user experience.
 
+## 🌟 Live Demo
+
+**[👉 View Live Demo](https://swapnil-ravate.github.io/productivity-dashboard/)**
+
+Try out the productivity dashboard in action!
+
 ## ✨ Features
 
 ### 📋 To-Do List
